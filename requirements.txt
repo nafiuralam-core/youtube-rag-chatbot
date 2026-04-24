@@ -1,0 +1,12 @@
+streamlit
+python-dotenv
+youtube-transcript-api
+chromadb
+langchain
+langchain-community
+langchain-core
+langchain-google-genai
+langchain-chroma
+langgraph
+sentence-transformers
+langchain-huggingface
